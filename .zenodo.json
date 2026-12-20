@@ -1,0 +1,20 @@
+{
+  "title": "mantle",
+  "upload_type": "software",
+  "description": "A wrapper around REBOUND for astrodynamics",
+  "license": "GPL-3.0-or-later",
+  "creators": [
+    {
+      "name": "Scharck, Luke",
+      "affiliation": "Auburn University"
+    }
+  ],
+  "keywords": ["astrodynamics", "REBOUND", "orbital mechanics"],
+  "related_identifiers": [
+    {
+      "identifier": "10.1051/0004-6361/201118085",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    }
+  ]
+}
