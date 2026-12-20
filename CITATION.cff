@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both it and REBOUND."
+title: "Your Repository Title"
+version: 1.0.0
+date-released: 2026-12-20
+license: GPL-3.0-or-later
+authors:
+  - family-names: "Scharck"
+    given-names: "Luke"
+    affiliation: "Auburn University"
+references:
+  - type: article
+    authors:
+      - family-names: "Rein"
+        given-names: "Hanno"
+      - family-names: "Liu"
+        given-names: "Shangfei"
+    title: "REBOUND: an open-source multi-purpose N-body code for collisional dynamics"
+    journal: "Astronomy & Astrophysics"
+    volume: 537
+    pages: "A128"
+    year: 2012
+    doi: "10.1051/0004-6361/201118085"
